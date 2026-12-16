@@ -1,0 +1,18 @@
+{
+  "name": "tres-en-raya-3d",
+  "version": "1.0.0",
+  "description": "Tres en raya 3D (tic-tac-toe) con three.js, IA con Q-learning y vault de Obsidian para aprendizaje y bitácora.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sync:vault": "node scripts/sync-vault.mjs"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.8"
+  }
+}

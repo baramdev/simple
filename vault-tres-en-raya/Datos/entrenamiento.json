@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-16T23:05:58.614Z",
+  "partidas": 1500,
+  "oponente": "autoplay",
+  "duracionMs": 21,
+  "estadosAprendidos": 2176,
+  "estadisticas": {
+    "ganadas": 935,
+    "perdidas": 383,
+    "empates": 182
+  }
+}
